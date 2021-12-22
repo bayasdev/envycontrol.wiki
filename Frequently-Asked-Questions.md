@@ -1,4 +1,19 @@
-## Graphics modes explained
+## How is this different from `optimus-manager`? 🤷‍♂️
+
+EnvyControl is a much lighter tool designed with simplicity in mind, it doesn't requires extensive config files or having a daemon running 24/7 on your system as well as having to install a patched version of GDM if you're a Gnome user. EnvyControl is also compatible with most Linux distributions (including Arch Linux, Debian, Ubuntu and its derivatives).
+
+Feel free to use the tool of your choice.
+
+## What to do if my display manager is not supported? ⚠️
+
+This step is only required for `nvidia` mode, you need to setup your display to manager to execute a script with the following content:
+
+```
+xrandr --setprovideroutputsource modesetting NVIDIA-0
+xrandr --auto
+```
+
+## Graphics modes explained 🖼
 
 The current state of Nvidia Optimus laptops on Linux is sad, each mode comes with a downside so you may find yourself switching modes quite often.
 
@@ -29,8 +44,8 @@ The propietary driver implements dynamic power management (like Windows) only on
 
 Well, nouveau supports external screens on Wayland but it's laggy and prone to make your system crash.
 
-## Closing words
+## Should I buy Nvidia hardware? 🟩👁
 
-**Don't buy Nvidia hardware!**
+See this video 👇
 
 [![Linus Torvalds to Nvidia](https://img.youtube.com/vi/_36yNWw_07g/hqdefault.jpg)](https://youtu.be/_36yNWw_07g)
