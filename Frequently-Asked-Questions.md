@@ -1,0 +1,36 @@
+## Graphics modes explained
+
+The current state of Nvidia Optimus laptops on Linux is sad, each mode comes with a downside so you may find yourself switching modes quite often.
+
+### integrated
+
+This mode will power off the Nvidia GPU by blacklisting the Nvidia and nouveau drivers, as well as removing the card from the PCI bus using Udev rules.
+
+Since the dGPU is turned off your battery may last longer than on Windows, also you will be able to use Wayland and enjoy Linux without having to worry about overheating. **The downside is that you can't use any external screen because on most laptops the HDMI ports are wired to the dGPU.**
+
+### nvidia
+
+This mode will render both internal and external screens using the Nvidia GPU, it requires the propietary Nvidia drivers to be installed and currently it's only compatible with Intel + Nvidia systems.
+
+It works by creating a X.org config file with the Intel iGPU attached to an inactive screen forcing the system to render all screens with the Nvidia dGPU. It will also enable modesetting for the Nvidia driver which is required for PRIME synchronzation.
+
+**The downsides are that you can't use Wayland, your battery will drain in a couple of minutes, the laptop will overheat even if doing nothing and the fans will go brrrrr.**
+
+**This is the recommended mode for working with external screens, if tearing appears on external screens please use [nvidia-force-comp-pipeline
+](https://github.com/Askannz/nvidia-force-comp-pipeline).**
+
+### hybrid
+
+This is the default behavior for both Nvidia and nouveau drivers, the dGPU can be accesed on-demand with `DRI_PRIME=1 <command>` for nouveau or `__NV_PRIME_RENDER_OFFLOAD=1 __VK_LAYER_NV_optimus=NVIDIA_only __GLX_VENDOR_LIBRARY_NAME=nvidia <command>` for the propietary driver.
+
+The propietary driver implements dynamic power management (like Windows) only on Turing and newer cards paired with Intel 8th gen or newer processors. [Read the official documentation to enable it if you're eligible.](http://us.download.nvidia.com/XFree86/Linux-x86_64/495.46/README/dynamicpowermanagement.html)
+
+**The downsides are poor battery life on cards that don't support dynamic power management (like mine), external screens are laggy due to a broken reverse PRIME implementation on X.org and Wayland crashes if an external screen is connected (tested on Gnome).**
+
+Well, nouveau supports external screens on Wayland but it's laggy and prone to make your system crash.
+
+## Closing words
+
+**Don't buy Nvidia hardware!**
+
+[![Linus Torvalds to Nvidia](https://img.youtube.com/vi/_36yNWw_07g/hqdefault.jpg)](https://youtu.be/_36yNWw_07g)
