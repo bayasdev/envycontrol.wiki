@@ -4,7 +4,7 @@ EnvyControl is a much lighter tool designed with simplicity in mind, it doesn't 
 
 Feel free to use the tool of your choice.
 
-## What to do if my display manager is not supported? ⚠️
+## What to do if my display manager is not supported?
 
 This step is only required for `nvidia` mode, you need to setup your display to manager to execute a script with the following content:
 
