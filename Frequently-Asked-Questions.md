@@ -13,6 +13,10 @@ xrandr --setprovideroutputsource modesetting NVIDIA-0
 xrandr --auto
 ```
 
+## A note for Ubuntu users
+
+Ubuntu bundles its own tool for managing Nvidia Optimus graphics, before using EnvyControl please run `sudo prime-select on-demand` followed by `sudo systemctl disable gpu-manager.service` to prevent gpu-manager from interfering.
+
 ## Graphics modes explained
 
 The current state of Nvidia Optimus laptops on Linux is sad, each mode comes with a downside so you may find yourself switching modes quite often.
