@@ -1,4 +1,5 @@
-# General Questions
+# Frequently Asked Questions (FAQ)
+
 ## How is this different from `optimus-manager`?
 
 EnvyControl is a much lighter tool designed with simplicity in mind, it doesn't requires extensive config files or having a daemon running 24/7 on your system as well as having to install a patched version of GDM if you're a Gnome user. EnvyControl is also compatible with most Linux distributions (including Arch Linux, Debian, Ubuntu and its derivatives).
@@ -42,28 +43,27 @@ See this video 👇
 
 [![Linus Torvalds to Nvidia](https://img.youtube.com/vi/_36yNWw_07g/hqdefault.jpg)](https://youtu.be/_36yNWw_07g)
 
-# Compatibility
+# Tested distros
 
-## Tested distros
-
-- Arch Linux (KDE and Gnome)
-- Fedora 35 (Gnome)
-- Ubuntu 21.10 (Gnome)
-- Manjaro (KDE, Gnome and Xfce)
+- Arch Linux (Plasma, MATE, Xfce and Gnome)
+- Fedora 35-37 (Gnome, Plasma)
+- Ubuntu 20.04-22.10 (Gnome, Plasma)
+- Linux Mint 21 (Cinnamon)
+- Manjaro (Plasma, MATE, Xfce and Gnome)
 
 Feel free to report me if EnvyControl works on other distros in order to update this list.
 
-### A note for Ubuntu users
+## Instructions for Ubuntu and its derivatives
 
-Ubuntu bundles its own tool for managing Nvidia Optimus graphics, before using EnvyControl please run `sudo prime-select on-demand` followed by `sudo systemctl disable gpu-manager.service` to prevent gpu-manager from interfering.
+Ubuntu bundles its own tool for managing Nvidia Optimus graphics, before using EnvyControl please run `sudo prime-select on-demand` followed by `sudo systemctl mask gpu-manager.service` to prevent gpu-manager from interfering.
 
-## Supported Display Managers
+# Supported Display Managers
 
 - GDM
 - SDDM
 - LightDM
 
-### What to do if my display manager is not supported?
+## What to do if my display manager is not supported?
 
 This step is only required for `nvidia` mode, you need to setup your display to manager to execute a script with the following content:
 
