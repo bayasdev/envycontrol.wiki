@@ -71,3 +71,8 @@ This step is only required for `nvidia` mode, you need to setup your display to 
 xrandr --setprovideroutputsource modesetting NVIDIA-0
 xrandr --auto
 ```
+
+# Known workarounds
+## Display runs at 1FPS when lid is closed on hybrid mode
+Try disabling DRI3 and falling back to DRI2 as stated [here](https://gitlab.freedesktop.org/xorg/xserver/-/issues/1028#note_1067790).
+- Add `LIBGL_DRI3_DISABLE=true` to `/etc/environment` and reboot.
