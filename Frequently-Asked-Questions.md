@@ -45,11 +45,16 @@ See this video 👇
 
 # Tested distros
 
-- Arch Linux (Plasma, MATE, Xfce and Gnome)
-- Fedora 35-37 (Gnome, Plasma)
-- Ubuntu 20.04-22.10 (Gnome, Plasma)
-- Linux Mint 21 (Cinnamon)
-- Manjaro (Plasma, MATE, Xfce and Gnome)
+- Arch Linux (GNOME, MATE, Plasma, Xfce)
+- Debian 11 (GNOME, Plasma, Xfce)
+- ElementaryOS 6.x,7.x (Pantheon)
+- EndeavourOS (GNOME, Plasma, Xfce)
+- Fedora 36,37 (GNOME, Plasma, Xfce)
+- Linux Mint 20,21 (Cinnamon, Xfce)
+- Manjaro (GNOME, Plasma, MATE, Xfce)
+- MX Linux 21 (Plasma, Xfce)
+- Regolith 2.x (i3wm)
+- Ubuntu 20.04.x,22.04.x (GNOME, Plasma, XFCE, MATE)
 
 Feel free to report me if EnvyControl works on other distros in order to update this list.
 
