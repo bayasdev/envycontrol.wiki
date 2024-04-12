@@ -55,6 +55,7 @@ See this video 👇
 - MX Linux 21 (Plasma, Xfce)
 - Regolith 2.x (i3wm)
 - Ubuntu 20.04.x,22.04.x (GNOME, Plasma, XFCE, MATE)
+- Void Linux (bspwm, dwm)
 
 Feel free to report me if EnvyControl works on other distros in order to update this list.
 
